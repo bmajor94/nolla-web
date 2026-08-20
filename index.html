@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#211a27" />
+    <meta name="description" content="한 기기로 함께 즐기는 NOLLA 커플 미니 게임" />
+    <title>NOLLA — One phone, two hearts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <button class="brand" data-nav="home" aria-label="NOLLA 홈으로 이동">
+          <span class="brand-word">nolla</span>
+          <span class="brand-sub">ONE PHONE, TWO HEARTS</span>
+        </button>
+        <nav class="desktop-nav" aria-label="주요 메뉴">
+          <button class="nav-link is-active" data-nav="home">오늘</button>
+          <button class="nav-link" data-nav="archive">추억</button>
+          <button class="nav-link" data-nav="settings">설정</button>
+        </nav>
+        <div class="together-pill"><i></i> TOGETHER</div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+
+      <nav class="mobile-nav" aria-label="주요 메뉴">
+        <button class="nav-link is-active" data-nav="home"><span>♜</span>오늘</button>
+        <button class="nav-link" data-nav="archive"><span>✦</span>추억</button>
+        <button class="nav-link" data-nav="settings"><span>⚙</span>설정</button>
+      </nav>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
